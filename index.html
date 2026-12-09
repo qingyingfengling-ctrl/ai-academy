@@ -78,11 +78,14 @@
 .handout-media-list{list-style:none;padding:0}
 .handout-media-list li{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid #e2e7ef}
 .handout-media-list :is(h3,h4,p){margin:0}
-.handout-missing{display:grid;place-items:center;min-height:82px;padding:6px;text-align:center;font-size:13px;line-height:1.45;color:#536170;border:1px dashed #c5cdd7;border-radius:10px;background:#f5f6f8}
+.handout-image{display:block;width:100%;object-fit:contain;border:1px solid #e9edf2;background:#f5f6f8}
+.handout-media-list .handout-image{width:86px;height:86px;object-fit:cover;object-position:center}
+.handout-compare .handout-image{aspect-ratio:4 / 3}
+.handout-image-grid .handout-image{aspect-ratio:1;object-fit:cover;margin-bottom:4px}
+.handout .sell-through-result .handout-image{width:96px;height:124px;padding:6px;background:white}
 .handout-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .handout-compare > *{margin:0}
 .handout-compare figure{display:flex;flex-direction:column;justify-content:space-between}
-.handout-compare figure > .handout-missing{flex:1}
 .handout-image-grid,.handout-factors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center}
 .handout-factors{grid-template-columns:repeat(3,minmax(0,1fr))}
 .handout-factors dt{font-weight:700;overflow-wrap:anywhere}
@@ -102,7 +105,6 @@
 .handout-prompt textarea{display:block;background:transparent;color:inherit;padding:4px 0;border:0;resize:vertical;field-sizing:content;min-height:3lh;margin-bottom:8px}
 .handout-prompt button{width:100%;padding:5px 10px;border:1px solid #d7dce0;border-radius:999px;background:white;color:#252b30}
 .handout-prompt button:hover{background:#eef3fa}
-.handout .sell-through-result > .handout-missing{min-height:124px}
 @media(max-width:520px){
   .handout-compare{grid-template-columns:1fr}
   .handout-image-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -165,17 +167,18 @@
 
   <h2>二、AI 的发展历史：人类是如何一步步走到今天的？</h2>
   <p>AI 并不是 ChatGPT 出现之后才诞生的。它已经经历了七十余年的发展，其中还经历过多次技术瓶颈、投资退潮和行业复苏。</p>
+  <p><small>本节配图为教学插画，用于示意相关人物、事件与技术。</small></p>
   <ol class="handout-media-list">
-    <li><span class="handout-missing">图灵原图待补</span><div><small>1950年 · 思想起源</small><h3>图灵测试 Turing Test</h3><p>艾伦·图灵提出著名的模仿游戏，探讨机器能否表现出类似人类的智能行为。</p></div></li>
-    <li><span class="handout-missing">会议原图待补</span><div><small>1956年 · AI 正式诞生</small><h3>达特茅斯会议 Dartmouth Workshop</h3><p>人工智能成为一个独立的研究领域。早期科学家希望通过逻辑和规则实现机器智能。</p></div></li>
-    <li><span class="handout-missing">感知机原图待补</span><div><small>1957–1958年 · 学习能力萌芽</small><h3>感知机 Perceptron</h3><p>早期人工神经网络开始发展，机器可以通过训练调整参数，而不仅仅依赖人工编写的规则。</p></div></li>
-    <li><span class="handout-missing">专家系统原图待补</span><div><small>1980年代 · 专家系统兴起</small><h3>专家系统 Expert System</h3><p>将医生、工程师等专家的知识转化为计算机规则。企业开始尝试商业化应用，但规则维护成本很高。</p></div></li>
-    <li><span class="handout-missing">深蓝原图待补</span><div><small>1997年 · 专用智能突破</small><h3>深蓝 Deep Blue</h3><p>IBM 的计算机击败国际象棋世界冠军，展示了搜索算法、计算能力与专业知识的威力。</p></div></li>
-    <li><span class="handout-missing">AlexNet 原图待补</span><div><small>2012年 · 深度学习爆发</small><h3>AlexNet</h3><p>深度神经网络在图像识别竞赛中取得突破性成绩。GPU、大数据和神经网络的结合推动了新一轮 AI 浪潮。</p></div></li>
-    <li><span class="handout-missing">AlphaGo 原图待补</span><div><small>2016年 · 强化学习突破</small><h3>AlphaGo</h3><p>结合深度学习、强化学习与搜索技术，在围棋比赛中击败李世石。</p></div></li>
-    <li><span class="handout-missing">架构原图待补</span><div><small>2017年 · 大模型技术基础</small><h3>Transformer 架构</h3><p>论文《Attention Is All You Need》发表，为后来许多主流大语言模型奠定技术基础。</p></div></li>
-    <li><span class="handout-missing">ChatGPT 原图待补</span><div><small>2022年 · 生成式 AI 大众化</small><h3>ChatGPT</h3><p>普通人开始通过自然语言使用大语言模型，AI 的交互门槛显著降低。</p></div></li>
-    <li><span class="handout-missing">智能体原图待补</span><div><small>2023年至今 · 智能体应用加速</small><h3>AI Agent</h3><p>大模型开始与外部工具、知识库、业务系统相结合，从生成内容逐步走向任务执行。</p></div></li>
+    <li><img class="handout-image" src="assets/lesson-01/turing.webp" alt="图灵与早期计算设备的教学插画" loading="lazy" decoding="async"><div><small>1950年 · 思想起源</small><h3>图灵测试 Turing Test</h3><p>艾伦·图灵提出著名的模仿游戏，探讨机器能否表现出类似人类的智能行为。</p></div></li>
+    <li><img class="handout-image" src="assets/lesson-01/dartmouth.webp" alt="研究者围在黑板前讨论的达特茅斯会议教学插画" loading="lazy" decoding="async"><div><small>1956年 · AI 正式诞生</small><h3>达特茅斯会议 Dartmouth Workshop</h3><p>人工智能成为一个独立的研究领域。早期科学家希望通过逻辑和规则实现机器智能。</p></div></li>
+    <li><img class="handout-image" src="assets/lesson-01/perceptron.webp" alt="感知机设备与用于识别的图案卡片" loading="lazy" decoding="async"><div><small>1957–1958年 · 学习能力萌芽</small><h3>感知机 Perceptron</h3><p>早期人工神经网络开始发展，机器可以通过训练调整参数，而不仅仅依赖人工编写的规则。</p></div></li>
+    <li><img class="handout-image" src="assets/lesson-01/expert-system.webp" alt="显示决策树的早期计算机示意" loading="lazy" decoding="async"><div><small>1980年代 · 专家系统兴起</small><h3>专家系统 Expert System</h3><p>将医生、工程师等专家的知识转化为计算机规则。企业开始尝试商业化应用，但规则维护成本很高。</p></div></li>
+    <li><img class="handout-image" src="assets/lesson-01/deep-blue.webp" alt="国际象棋棋盘与深蓝计算机示意" loading="lazy" decoding="async"><div><small>1997年 · 专用智能突破</small><h3>深蓝 Deep Blue</h3><p>IBM 的计算机击败国际象棋世界冠军，展示了搜索算法、计算能力与专业知识的威力。</p></div></li>
+    <li><img class="handout-image" src="assets/lesson-01/alexnet.webp" alt="图像经卷积特征层逐步分类的 AlexNet 示意" loading="lazy" decoding="async"><div><small>2012年 · 深度学习爆发</small><h3>AlexNet</h3><p>深度神经网络在图像识别竞赛中取得突破性成绩。GPU、大数据和神经网络的结合推动了新一轮 AI 浪潮。</p></div></li>
+    <li><img class="handout-image" src="assets/lesson-01/alphago.webp" alt="围棋棋盘与计算机围棋比赛示意" loading="lazy" decoding="async"><div><small>2016年 · 强化学习突破</small><h3>AlphaGo</h3><p>结合深度学习、强化学习与搜索技术，在围棋比赛中击败李世石。</p></div></li>
+    <li><img class="handout-image" src="assets/lesson-01/transformer.webp" alt="Transformer 的编码器、解码器与注意力连接示意" loading="lazy" decoding="async"><div><small>2017年 · 大模型技术基础</small><h3>Transformer 架构</h3><p>论文《Attention Is All You Need》发表，为后来许多主流大语言模型奠定技术基础。</p></div></li>
+    <li><img class="handout-image" src="assets/lesson-01/chatgpt.webp" alt="代表 ChatGPT 的对话界面示意" loading="lazy" decoding="async"><div><small>2022年 · 生成式 AI 大众化</small><h3>ChatGPT</h3><p>普通人开始通过自然语言使用大语言模型，AI 的交互门槛显著降低。</p></div></li>
+    <li><img class="handout-image" src="assets/lesson-01/agent.webp" alt="连接记忆、工具与执行环节的智能体示意" loading="lazy" decoding="async"><div><small>2023年至今 · 智能体应用加速</small><h3>AI Agent</h3><p>大模型开始与外部工具、知识库、业务系统相结合，从生成内容逐步走向任务执行。</p></div></li>
   </ol>
   <p>如果将这段历史浓缩成一条主线，就是人类不断探索如何让机器具备更多能力：</p>
   <ol class="handout-sequence">
@@ -241,7 +244,7 @@
 <form class="sell-through" id="sell-through-form" aria-labelledby="sell-through-title">
   <h4 id="sell-through-title">商品售罄率预测模拟器</h4>
   <div class="sell-through-result">
-    <div class="handout-missing">开衫原图待补</div>
+    <img class="handout-image" src="assets/lesson-01/cardigan.webp" alt="米棕色针织开衫示意" loading="lazy" decoding="async">
     <div>
       <label for="prediction">模型预测售罄率</label>
       <output id="prediction" for="price trend match" aria-live="off">72.8%</output>
@@ -274,9 +277,9 @@
   <p>如果未来能够通过历史样本自动学习权重，并验证新款预测能力，就可以进一步演化成机器学习预测模型。</p>
   <h3>4.3 机器学习的三种经典学习方式</h3>
   <ul class="handout-media-list">
-    <li><span class="handout-missing">监督学习原图待补</span><div><h4>Supervised Learning 监督学习</h4><p>有历史数据，也有已知答案。</p><p>例如：根据历史商品特征和实际销量，预测新商品销量。</p></div></li>
-    <li><span class="handout-missing">无监督学习原图待补</span><div><h4>Unsupervised Learning 无监督学习</h4><p>有数据，但没有预先标注的答案。</p><p>例如：根据消费者的购买习惯自动划分客群。</p></div></li>
-    <li><span class="handout-missing">强化学习原图待补</span><div><h4>Reinforcement Learning 强化学习</h4><p>通过与环境互动获得奖励反馈，学习更好的行动策略。</p><p>例如：在模拟环境中探索能够提高长期收益的库存分配策略。</p></div></li>
+    <li><img class="handout-image" src="assets/lesson-01/supervised.webp" alt="以有标签的猫狗样本进行分类的示意" loading="lazy" decoding="async"><div><h4>Supervised Learning 监督学习</h4><p>有历史数据，也有已知答案。</p><p>例如：根据历史商品特征和实际销量，预测新商品销量。</p></div></li>
+    <li><img class="handout-image" src="assets/lesson-01/unsupervised.webp" alt="数据点根据相似性分成三组的聚类示意" loading="lazy" decoding="async"><div><h4>Unsupervised Learning 无监督学习</h4><p>有数据，但没有预先标注的答案。</p><p>例如：根据消费者的购买习惯自动划分客群。</p></div></li>
+    <li><img class="handout-image" src="assets/lesson-01/reinforcement.webp" alt="智能体在格子地图中尝试走向奖励目标" loading="lazy" decoding="async"><div><h4>Reinforcement Learning 强化学习</h4><p>通过与环境互动获得奖励反馈，学习更好的行动策略。</p><p>例如：在模拟环境中探索能够提高长期收益的库存分配策略。</p></div></li>
   </ul>
   <p>此外，现代大语言模型还大量使用 Self-supervised Learning（自监督学习），从原始数据本身构造学习目标。我们会在第四讲深入研究。</p>
 
@@ -285,7 +288,7 @@
   <p>它的设计灵感部分来自人类大脑的神经元，但并不是对人类大脑的完整复制。</p>
   <h3>5.1 人工神经元如何工作？</h3>
   <div class="handout-compare">
-    <figure class="handout-figure"><div class="handout-missing">生物神经元原图待补</div><figcaption><strong>Biological Neuron</strong><br>生物神经元</figcaption></figure>
+    <figure class="handout-figure"><img class="handout-image" src="assets/lesson-01/biological-neuron.webp" alt="由树突、细胞体、轴突及轴突末端构成的生物神经元示意" loading="lazy" decoding="async"><figcaption><strong>Biological Neuron</strong><br>生物神经元</figcaption></figure>
     <figure class="handout-figure">
       <svg viewBox="0 0 360 240" role="img" aria-label="三个输入 x1、x2、x3 分别经过权重 w1、w2、w3，加权求和与激活并输出 y。">
         <path d="M50 45l130 75M50 120h130M50 195l130-75M220 120h68" fill="none" stroke="#7d89a5" stroke-width="2"/>
@@ -364,10 +367,10 @@
   <p>深度学习可以直接从大量图像中学习有用的特征表示。</p>
   <figure class="handout-figure">
     <div class="handout-image-grid">
-      <div><div class="handout-missing">白衬衫原图待补</div><strong>原始图片</strong></div>
-      <div><div class="handout-missing">边缘线条原图待补</div><strong>边缘线条</strong></div>
-      <div><div class="handout-missing">局部特征原图待补</div><strong>局部特征</strong></div>
-      <div><div class="handout-missing">整体识别原图待补</div><strong>整体识别</strong></div>
+      <div><img class="handout-image" src="assets/lesson-01/shirt-input.webp" alt="作为识别输入的白色长袖衬衫示意" loading="lazy" decoding="async"><strong>原始图片</strong></div>
+      <div><img class="handout-image" src="assets/lesson-01/shirt-edges.webp" alt="用亮色线条勾勒的白衬衫边缘示意" loading="lazy" decoding="async"><strong>边缘线条</strong></div>
+      <div><img class="handout-image" src="assets/lesson-01/shirt-detail.webp" alt="白衬衫的领口、面料与纽扣局部" loading="lazy" decoding="async"><strong>局部特征</strong></div>
+      <div><img class="handout-image" src="assets/lesson-01/shirt-result.webp" alt="穿着白衬衫的模特，用于说明整体识别" loading="lazy" decoding="async"><strong>整体识别</strong></div>
     </div>
     <figcaption>图像识别中可能出现的层级特征学习示意，并非实际模型中间层的可视化结果。</figcaption>
   </figure>
@@ -386,10 +389,11 @@
   <p>在生成式 AI 大规模普及之前，企业已经使用了很多预测和识别类 AI。</p>
   <p>例如销量预测、商品分类、信用风险评估、个性化推荐等。</p>
   <p>生成式 AI 的突出特点是，它可以根据学习到的数据分布，生成新的内容。</p>
+  <p><small>下方商品图与设计图为教学示意。</small></p>
   <div class="handout-compare">
     <div class="handout-figure">
       <h3>预测与识别类 AI</h3>
-      <div class="handout-missing">红色连衣裙商品原图待补</div>
+      <img class="handout-image" src="assets/lesson-01/red-dress.webp" alt="用于预测分类示例的红色连衣裙商品示意" loading="lazy" decoding="async">
       <small>输入：商品图片</small>
       <div aria-hidden="true">↓</div>
       <p>商品类别：连衣裙<br>颜色：红色</p>
@@ -399,7 +403,7 @@
       <h3>Generative AI 生成式 AI</h3>
       <p>请设计一件红色圣诞主题连衣裙。</p>
       <div aria-hidden="true">↓</div>
-      <div class="handout-missing">圣诞主题连衣裙生成原图待补</div>
+      <img class="handout-image" src="assets/lesson-01/christmas-dress.webp" alt="红裙配以白色绒边及圣诞装饰的设计示意" loading="lazy" decoding="async">
       <small>输出：新生成的设计内容</small>
     </div>
   </div>
