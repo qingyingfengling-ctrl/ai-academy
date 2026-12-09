@@ -1,16 +1,70 @@
 .course-recap{margin-top:30px;border-top:1px solid #e2e7ef}
 .course-recap .course-recap-original{display:block;line-height:0}
 .course-recap img{display:block;width:100%;height:auto}
-.course-recap-panels{
-  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;
-  list-style:none;padding:0;margin:16px 0
+
+.recap-poster{
+  --poster-ink:#132d4d;
+  --poster-blue:#214b82;
+  --poster-paper:#f9f8f2;
+  padding:6px;border:1px solid #93a9c0;border-radius:8px;
+  background:var(--poster-paper);color:var(--poster-ink)
 }
-.course-recap-panels li{min-width:0}
-.course-recap-panels figure{
-  margin:0;height:100%;overflow:hidden;border:1px solid #d5e2ef;
-  border-radius:12px;background:#f5f9fe
+.recap-poster-header{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(165px,30%);gap:10px;
+  align-items:center;padding:12px;background:#173763;color:#fff;border-radius:5px 5px 2px 2px
 }
-.course-recap-panels img{border-radius:0}
-.course-recap-panels figure > figcaption{margin:0;padding:12px;color:#24364b}
-.course-recap-panels strong{display:block;margin-bottom:4px;color:#254d85;font-size:16px}
-@media(max-width:520px){.course-recap-panels{grid-template-columns:1fr}}
+.course-recap .recap-poster-header{border:0}
+.course-recap .recap-poster-header h3{margin:0;color:#fff;font-size:clamp(18px,2.3vw,26px);line-height:1.3}
+.recap-poster-header p{margin:3px 0 0;font-size:13px;line-height:1.45}
+.recap-poster-header p[lang]{color:#d9e7fb}
+.recap-poster-goals{
+  display:grid;gap:2px;padding:7px 9px;border-radius:4px;color:var(--poster-ink);
+  background:#f3f7ff;font-size:12px;line-height:1.4
+}
+.recap-poster-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-block:6px}
+.recap-poster-panel{border:1px solid #91a7bf;border-radius:5px;background:#fffdf7;min-width:0;overflow:hidden}
+.recap-poster-wide{grid-column:span 2}
+.course-recap .recap-poster-panel h4{
+  display:flex;align-items:flex-start;gap:5px;margin:0;padding:4px 6px;
+  background:var(--poster-blue);color:white;font-size:14px;line-height:1.35
+}
+.recap-poster-panel h4 span{
+  display:grid;place-items:center;flex:none;width:18px;height:18px;border-radius:50%;
+  background:#e4efff;color:var(--poster-ink);font-size:12px
+}
+.recap-poster-content{padding:7px;line-height:1.5;font-size:13px}
+.recap-poster-content p{margin:0 0 5px}
+.recap-poster-content > :last-child{margin-bottom:0}
+.recap-poster-content small{display:block;line-height:1.35;color:#425778}
+.recap-poster-illustrated img{float:right;width:35%;max-width:105px;margin:0 0 3px 5px;mix-blend-mode:multiply}
+.recap-poster-illustrated::after{content:"";display:block;clear:both}
+.recap-poster-terms{display:grid;gap:2px;margin:0 0 6px}
+.recap-poster-terms dt{font-weight:700;color:#234b7e}
+.recap-poster-terms dd{margin:0 0 4px;padding-bottom:4px;border-bottom:1px solid #dce4ed}
+.recap-poster-flow{display:flex;flex-wrap:wrap;align-items:center;gap:3px;margin-bottom:5px}
+.recap-poster-flow span{
+  padding:1px 6px;border:1px solid #afc6df;border-radius:4px;background:#e7eff9
+}
+.recap-poster-flow span:nth-of-type(even){border-color:#bdcbb2;background:#eaf1e3}
+.recap-poster-prefix{padding:4px 5px;background:#f5ead9;border-radius:3px}
+.recap-poster-stack{display:grid;gap:4px;list-style:none;padding:0;margin:0 0 6px}
+.recap-poster-stack li{margin:0;padding:3px 5px;border-radius:4px;background:#e7eff9}
+.recap-poster-stack li:nth-child(2){background:#e9e5f5}
+.recap-poster-stack li:nth-child(3){background:#e5efe5}
+.recap-poster-stack li:nth-child(4){background:#f5ecd9}
+.recap-poster-attention{display:grid;grid-template-columns:minmax(70px,26%) minmax(0,1fr);gap:7px;align-items:center}
+.recap-poster-attention img{mix-blend-mode:multiply}
+.recap-poster-meter{display:grid;grid-template-columns:4em minmax(0,1fr) 4em;align-items:center;gap:4px;font-size:12px}
+.recap-poster-meter meter{width:100%;height:12px}
+.recap-poster-meter meter::-webkit-meter-optimum-value{background:#50799e}
+.recap-poster-meter meter::-moz-meter-bar{background:#50799e}
+.recap-poster-footer{
+  display:flex;flex-wrap:wrap;align-items:center;gap:3px 8px;padding:5px 8px;
+  border:1px solid #adc0d6;border-radius:4px;background:#e5edf8;font-size:13px;line-height:1.45
+}
+@media(max-width:760px){
+  .recap-poster-grid,.recap-poster-header{grid-template-columns:1fr}
+  .recap-poster-wide{grid-column:auto}
+  .recap-poster-content{font-size:14px;padding:9px}
+  .recap-poster-panel h4{font-size:15px}
+}

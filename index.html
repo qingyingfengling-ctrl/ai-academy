@@ -898,34 +898,115 @@ C款：销量150件，库存20件。
 </ul>
 </div>
 <div class="course-recap handout" id="lesson-02-comic">
-  <h2>本讲回顾漫画：从一个问题到一条可核对的建议</h2>
-  <p>跟着商品企划同事，回顾大语言模型从接收问题到生成答案的过程。</p>
-  <ol class="course-recap-panels">
-    <li><figure>
-      <img src="assets/lesson-02/recap/01-question.webp" width="480" height="347" loading="lazy" alt="商品企划同事向电脑询问白衬衫是否需要追单">
-      <figcaption><strong>01 · 流畅回答从哪里来？</strong> 从统计语言模型到 Transformer（变换器），预测文本的能力逐步提高。回答流畅时，仍要核对事实和数据。</figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/02-tokens.webp" width="480" height="347" loading="lazy" alt="电脑把输入拆成片段，再把片段表示成数字向量">
-      <figcaption><strong>02 · 把问题转成模型能算的输入</strong> Tokenization（分词）把问题拆成 Token（词元）。Embedding（向量嵌入）把词元编号映射成可计算的向量。</figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/03-attention.webp" width="480" height="347" loading="lazy" alt="电脑从已经可见的词元查找库存线索，未来词元处于遮挡状态">
-      <figcaption><strong>03 · 从上下文找线索</strong> Transformer 用 Attention（注意力）汇集可见位置的信息，再用前馈网络加工表示。在因果注意力中，当前位置看不到未来词元。</figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/04-generation.webp" width="480" height="347" loading="lazy" alt="同一个句子开头在选择不同候选词元后向两条路径延伸">
-      <figcaption><strong>04 · 一次接上一个词元</strong> Next Token Prediction（下一词元预测）给候选片段分配概率。选中的词元接回输入，下次预测会用到这个新线索。</figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/05-training.webp" width="480" height="347" loading="lazy" alt="训练时调节模型旋钮，回答新问题时用调好的模型处理输入">
-      <figcaption><strong>05 · 区分训练和回答问题</strong> Training（训练）根据误差调整 Parameters（模型参数）。Inference（推理）通常使用已有参数处理新输入；补充库存表会改变当次上下文。</figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/06-review.webp" width="480" height="347" loading="lazy" alt="两位同事核对库存表与到货日期，再决定是否批准追单">
-      <figcaption><strong>06 · 用证据验收建议</strong> 用同一批样本比较 GPT 与 Claude 的正确率和可追溯性。核对库存、销量和交期；证据不足时标明缺项，再由人审批。</figcaption>
-    </figure></li>
-  </ol>
+  <h2>本讲回顾漫画</h2>
+  <div class="recap-poster" aria-label="第二讲知识总览漫画">
+    <header class="recap-poster-header">
+      <div>
+        <h3>第二讲：大语言模型是如何思考的</h3>
+        <p lang="en">How Do Large Language Models Work?</p>
+        <p>从一句问题，到一条有据可查的业务建议</p>
+      </div>
+      <div class="recap-poster-goals">
+        <strong>本讲回顾</strong>
+        <span>从分词到生成 · 区分参数和上下文 · 用业务证据验收</span>
+      </div>
+    </header>
+
+    <div class="recap-poster-grid">
+      <div class="recap-poster-panel">
+        <h4><span>1</span> 什么是大语言模型？</h4>
+        <div class="recap-poster-content recap-poster-illustrated">
+          <img src="assets/lesson-02/recap/model.webp" width="360" height="240" loading="lazy" alt="学习者在桌前对照资料和计算机的回答">
+          <p>LLM（大语言模型）从大量数据中学习语言规律。从统计语言模型到 Transformer（变换器），可利用的语境与任务范围逐步扩大。</p>
+          <p><strong>能答题，是可测试的表现。</strong> 业务事实仍要查证。</p>
+        </div>
+      </div>
+
+      <div class="recap-poster-panel">
+        <h4><span>2</span> 词元与向量怎样分工？</h4>
+        <div class="recap-poster-content">
+          <dl class="recap-poster-terms">
+            <dt>Tokenization 分词</dt><dd>把输入切成 Token（词元）并编号。</dd>
+            <dt>Embedding 向量嵌入</dt><dd>将编号映射成模型可计算的数字向量。</dd>
+          </dl>
+          <div class="recap-poster-flow" aria-label="输入切成三个片段，再转换成向量">
+            <span>白衬衫</span><span>库存</span><span>不足</span><b aria-hidden="true">→</b><span>向量</span>
+          </div>
+          <small>切分结果随分词器变化。</small>
+        </div>
+      </div>
+
+      <div class="recap-poster-panel">
+        <h4><span>3</span> Transformer 有哪些部件？</h4>
+        <div class="recap-poster-content">
+          <ol class="recap-poster-stack">
+            <li>词元嵌入 + 位置信息</li>
+            <li>自注意力：汇集语境线索</li>
+            <li>前馈网络：加工每个位置的表示</li>
+            <li>输出层：算出候选词元分数</li>
+          </ol>
+          <small>中间模块可重复多层，残差连接有助于传递信息。</small>
+        </div>
+      </div>
+
+      <div class="recap-poster-panel recap-poster-wide">
+        <h4><span>4</span> Attention 注意力：这个位置该看哪里？</h4>
+        <div class="recap-poster-content recap-poster-attention">
+          <img src="assets/lesson-02/recap/inspect.webp" width="360" height="240" loading="lazy" alt="一名学习者用放大镜查看不同词元">
+          <div>
+            <p><strong>查询 Q</strong> 找线索，<strong>键 K</strong> 做匹配，<strong>值 V</strong> 提供信息。因果掩码遮住未来位置。</p>
+            <div class="recap-poster-meter"><span>白衬衫</span><meter value="7.1" max="100" aria-label="白衬衫，7.1%"></meter><span>7.1%</span></div>
+            <div class="recap-poster-meter"><span>库存不足</span><meter value="64.1" max="100" aria-label="库存不足，64.1%"></meter><span>64.1%</span></div>
+            <div class="recap-poster-meter"><span>建议</span><meter value="12.9" max="100" aria-label="建议，12.9%"></meter><span>12.9%</span></div>
+            <div class="recap-poster-meter"><span>补货</span><meter value="15.8" max="100" aria-label="补货，15.8%"></meter><span>15.8%</span></div>
+            <small>以「补货」位置为查询的课堂示意。</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="recap-poster-panel">
+        <h4><span>5</span> 答案如何一步步长出来？</h4>
+        <div class="recap-poster-content">
+          <p>Next Token Prediction（下一词元预测）为候选续写计算概率。选中的词元接回输入，再预测下一步。</p>
+          <p class="recap-poster-prefix">「白衬衫还有 24 件，因此……」</p>
+          <div class="recap-poster-flow"><span>建议</span><b aria-hidden="true">→</b><span>核对</span><b aria-hidden="true">→</b><span>交期</span></div>
+          <div class="recap-poster-flow"><span>暂不</span><b aria-hidden="true">→</b><span>追加</span></div>
+        </div>
+      </div>
+
+      <div class="recap-poster-panel">
+        <h4><span>6</span> 参数、训练与推理</h4>
+        <div class="recap-poster-content recap-poster-illustrated">
+          <img src="assets/lesson-02/recap/training.webp" width="360" height="240" loading="lazy" alt="带调节旋钮的模型工作站，旁边有训练样本和输入设备">
+          <p><strong>Parameters（参数）</strong>储存在模型中。Training（训练）用误差调整参数。</p>
+          <p>Inference（推理）通常用固定参数处理新输入。加一份库存表改变的是上下文。</p>
+        </div>
+      </div>
+
+      <div class="recap-poster-panel">
+        <h4><span>7</span> GPT 与 Claude 怎样比较？</h4>
+        <div class="recap-poster-content">
+          <div class="recap-poster-flow"><span>GPT</span><span>Claude</span></div>
+          <p>两者均有多个版本，能逐步生成文本。具体架构和训练配方以公开资料为准。</p>
+          <p>记录各自的模型版本，用同一批样本和同一套规则比较正确率、证据质量和成本。</p>
+        </div>
+      </div>
+
+      <div class="recap-poster-panel">
+        <h4><span>8</span> 追单建议如何验收？</h4>
+        <div class="recap-poster-content recap-poster-illustrated">
+          <img src="assets/lesson-02/recap/review.webp" width="360" height="240" loading="lazy" alt="两位商品企划人员核对货品清单和白衬衫">
+          <p>核对销量、库存、在途和交期，再由模型解释结果。缺资料就标出缺项，实际下单由人审批。</p>
+          <p><strong>本讲练习：</strong>试试补充交期前后，追单建议会怎样变。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="recap-poster-footer">
+      <strong>本讲主线</strong>
+      <span>问题 → 词元 → 向量 → 注意力与逐层计算 → 生成词元 → 核对业务证据</span>
+    </div>
+  </div>
 </div>
 </article>
 </div>
