@@ -29,6 +29,31 @@
 }
 #lesson1-review fieldset{min-width:0;margin:14px 0;border:1px solid #e2e7ef;border-radius:8px}
 #lesson1-review legend{font-weight:700;color:#345b85}
+.sell-through{padding:16px;border:1px solid #e2e5e8;border-radius:16px;background:#fff;color:#252b30}
+.sell-through h4{margin:0 0 12px;font-size:17px}
+.sell-through-result{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:center;gap:12px;margin:0 0 12px}
+.sell-through-result img{box-sizing:border-box;display:block;width:96px;height:124px;object-fit:contain;padding:7px;border:1px solid #eef0f2;border-radius:16px;background:#fff}
+.sell-through-result label,.sell-through-control label,.sell-through-formula p:first-child{font-size:14px;color:#515963}
+.sell-through #prediction{display:block;font-size:28px;font-weight:750;line-height:1.3;font-variant-numeric:tabular-nums}
+.sell-through meter{display:block;appearance:none;width:100%;height:9px;margin-top:12px;border-radius:999px;background:#eef0f1}
+.sell-through meter::-webkit-meter-bar{height:9px;border:0;border-radius:999px;background:#eef0f1}
+.sell-through meter::-webkit-meter-optimum-value{border-radius:999px;background:#3c805c}
+.sell-through meter::-moz-meter-bar{border-radius:999px;background:#3c805c}
+.sell-through-control{margin:10px 0}
+.sell-through-control > div{display:flex;justify-content:space-between;gap:12px}
+.sell-through-control output{font-variant-numeric:tabular-nums}
+.sell-through input[type=range]{appearance:none;display:block;height:24px;margin:8px 0 0;padding:0;border:0;border-radius:999px;background:#f1f2f3;cursor:pointer}
+.sell-through input[type=range]::-webkit-slider-thumb{appearance:none;width:20px;height:20px;border:1px solid #dfe3e6;border-radius:50%;background:#fff;box-shadow:0 1px 3px #18232f20}
+.sell-through input[type=range]::-moz-range-thumb{width:18px;height:18px;border:1px solid #dfe3e6;border-radius:50%;background:#fff;box-shadow:0 1px 3px #18232f20}
+.sell-through :is(input,button):focus-visible{outline:2px solid #285eac;outline-offset:3px}
+.sell-through-formula{margin-top:18px;padding-top:4px;border-top:1px solid #e2e5e8}
+.sell-through-equation{margin:22px 0;text-align:center;font:clamp(15px,2vw,19px)/1.65 Georgia,serif}
+.sell-through small{display:block;color:#515963}
+.sell-through button{display:block;width:100%;margin-top:10px;padding:5px 14px;border:1px solid #d7dce0;border-radius:999px;background:white;color:#252b30;font-size:14px}
+.sell-through button:hover{background:#f6f8fa}
+@media(forced-colors:active){
+  .sell-through input[type=range],.sell-through meter{appearance:auto}
+}
 </style><aside><h2 style="color:white">AI Academy</h2><a href="#" onclick="show(0);return false">学习首页</a><small style="color:#cbd8ec" id="progressText"></small><progress id="progress" max="30" value="0"></progress><h4>01 · 认识 AI 的底层世界</h4><a href="#" onclick="show(1);return false">01　AI 的前世今生</a><a href="#" onclick="show(2);return false">02　大语言模型是如何思考的</a><a href="#" onclick="show(3);return false">03　Token 与上下文窗口</a><a href="#" onclick="show(4);return false">04　AI 是如何被训练出来的</a><a href="#" onclick="show(5);return false">05　AI 的幻觉与能力边界</a><a href="#" onclick="show(6);return false">06　多模态 AI 与模型生态</a><h4>02 · AI 应用构建</h4><a href="#" onclick="show(7);return false">07　Prompt 提示词工程</a><a href="#" onclick="show(8);return false">08　API 接口</a><a href="#" onclick="show(9);return false">09　AI 应用的技术结构</a><a href="#" onclick="show(10);return false">10　RAG 检索增强生成</a><a href="#" onclick="show(11);return false">11　AI 编程与软件开发</a><a href="#" onclick="show(12);return false">12　从 Demo 到真实产品</a><h4>03 · AI Agent 智能体</h4><a href="#" onclick="show(13);return false">13　什么是真正的 Agent</a><a href="#" onclick="show(14);return false">14　Agent 的核心组成</a><a href="#" onclick="show(15);return false">15　Tool Calling 工具调用</a><a href="#" onclick="show(16);return false">16　Workflow 工作流</a><a href="#" onclick="show(17);return false">17　MCP 与 A2A 协议</a><a href="#" onclick="show(18);return false">18　Multi-Agent 多智能体</a><h4>04 · 企业级 AI 架构</h4><a href="#" onclick="show(19);return false">19　企业级 AI 整体架构</a><a href="#" onclick="show(20);return false">20　企业系统如何打通</a><a href="#" onclick="show(21);return false">21　AI 如何理解企业数据</a><a href="#" onclick="show(22);return false">22　AI 平台与模型管理</a><a href="#" onclick="show(23);return false">23　企业 AI 安全与治理</a><a href="#" onclick="show(24);return false">24　企业 AI 建设成本</a><h4>05 · AI 商业价值与解决方案</h4><a href="#" onclick="show(25);return false">25　AI 业务场景识别</a><a href="#" onclick="show(26);return false">26　AI 产品设计方法论</a><a href="#" onclick="show(27);return false">27　AI 项目价值评估</a><a href="#" onclick="show(28);return false">28　AI+供应链</a><a href="#" onclick="show(29);return false">29　AI 解决方案营销</a><a href="#" onclick="show(30);return false">30　企业 AI 转型战略</a></aside><main><div id="home"><div class="hero"><small>PERSONAL LEARNING PROGRAM</small><h1>AI 原理、智能体与企业级应用</h1>Artificial Intelligence: From Fundamentals to Enterprise Applications<p>30讲 · 每讲30–45分钟 · 建议10–15周</p><button onclick="show(1)">开始第一讲 →</button></div><section><h2>课程设计</h2><p>从底层原理到应用构建、智能体、企业架构和商业化。不要求编程基础，重点培养独立判断、设计、推动和评估 AI 项目的能力。</p><h3>阶段 1 · 认识 AI 的底层世界</h3><p>1. AI 的前世今生；2. 大语言模型是如何思考的；3. Token 与上下文窗口；4. AI 是如何被训练出来的；5. AI 的幻觉与能力边界；6. 多模态 AI 与模型生态</p><h3>阶段 2 · AI 应用构建</h3><p>7. Prompt 提示词工程；8. API 接口；9. AI 应用的技术结构；10. RAG 检索增强生成；11. AI 编程与软件开发；12. 从 Demo 到真实产品</p><h3>阶段 3 · AI Agent 智能体</h3><p>13. 什么是真正的 Agent；14. Agent 的核心组成；15. Tool Calling 工具调用；16. Workflow 工作流；17. MCP 与 A2A 协议；18. Multi-Agent 多智能体</p><h3>阶段 4 · 企业级 AI 架构</h3><p>19. 企业级 AI 整体架构；20. 企业系统如何打通；21. AI 如何理解企业数据；22. AI 平台与模型管理；23. 企业 AI 安全与治理；24. 企业 AI 建设成本</p><h3>阶段 5 · AI 商业价值与解决方案</h3><p>25. AI 业务场景识别；26. AI 产品设计方法论；27. AI 项目价值评估；28. AI+供应链；29. AI 解决方案营销；30. 企业 AI 转型战略</p><h3>固定教学方式</h3>知识导入 → 核心理论 → 漫画图解 → 商业案例 → 动手实践 → 课堂考试 → 知识沉淀。<h3>参考教材</h3>《人工智能：一种现代的方法》；Hands-On Large Language Models；AI Engineering（Chip Huyen）；吴恩达、李宏毅课程及官方技术文档。<h3>毕业项目</h3>独立完成时尚零售企业 AI 转型解决方案，涵盖业务痛点、技术架构、实施路径、投入预算与商业价值。</section></div><div id="pending" hidden><h1 id="pendingTitle"></h1><section>本讲尚未制作，后续逐讲更新。</section></div><div id="lesson" hidden><div class="hero"><small>LESSON 01 / 30 · 45分钟</small><h1>AI 的前世今生</h1>The Evolution of Artificial Intelligence<p>理解 AI、ML、NN、DL、GenAI、LLM 与 Agent 的关系。</p></div><article><h2>一、AI 的知识地图</h2>
 <figure class="lesson-diagram">
 <figcaption>七个核心概念如何关联</figcaption>
@@ -66,7 +91,39 @@
 </div>
 
 </figure>
-<p>传统编程：数据＋人工规则→结果。监督学习：历史数据＋已知结果→训练模型。以款式预评分为例，利用过去三年商品特征与售罄率学习统计关系。</p><table><tr><th>款式</th><th>价格</th><th>流行度</th><th>搭配性</th><th>售罄率</th></tr><tr><td>A</td><td>399</td><td>90</td><td>85</td><td>85%</td></tr><tr><td>B</td><td>699</td><td>60</td><td>50</td><td>35%</td></tr><tr><td>C</td><td>299</td><td>85</td><td>90</td><td>92%</td></tr><tr><td>D</td><td>599</td><td>70</td><td>65</td><td>48%</td></tr><tr><td>E</td><td>499</td><td>80</td><td>85</td><td>76%</td></tr></table><h3>互动实验：商品售罄率预测</h3><div id="prediction" style="font-size:32px;color:#285eac"></div><label>价格 <span id="pv"></span><input id="price" type="range" min="199" max="999" value="399" oninput="predict()"></label><label>流行度 <span id="tv"></span><input id="trend" type="range" min="0" max="100" value="80" oninput="predict()"></label><label>搭配性 <span id="mv"></span><input id="match" type="range" min="0" max="100" value="75" oninput="predict()"></label><p>y = 10 + 0.35 × 流行度 + 0.65 × 搭配性 − 0.035 × 价格</p><small>人工设定演示参数，并非真实训练结果。真正的机器学习通过训练数据和目标函数估计参数。事后验证命中率并自动学习权重是款式评分平台可探索的方向。</small><h3>学习方式</h3><p>Supervised Learning 监督学习：有标签，例如销量预测。Unsupervised Learning 无监督学习：无预先标签，例如客群聚类。Reinforcement Learning 强化学习：通过环境奖励学习策略，例如库存分配。Self-supervised Learning 自监督学习：从数据自身构造学习目标。</p><h2>五、神经网络 NN</h2><p>设计灵感部分来自生物神经元，并非完整复制大脑。</p>
+<p>传统编程：数据＋人工规则→结果。监督学习：历史数据＋已知结果→训练模型。以款式预评分为例，利用过去三年商品特征与售罄率学习统计关系。</p><table><tr><th>款式</th><th>价格</th><th>流行度</th><th>搭配性</th><th>售罄率</th></tr><tr><td>A</td><td>399</td><td>90</td><td>85</td><td>85%</td></tr><tr><td>B</td><td>699</td><td>60</td><td>50</td><td>35%</td></tr><tr><td>C</td><td>299</td><td>85</td><td>90</td><td>92%</td></tr><tr><td>D</td><td>599</td><td>70</td><td>65</td><td>48%</td></tr><tr><td>E</td><td>499</td><td>80</td><td>85</td><td>76%</td></tr></table>
+<h3 id="sell-through">互动实验：商品售罄率预测</h3>
+<p>拖动价格、流行度和搭配性的滑杆，观察简化线性模型的预测结果怎样变化。</p>
+<form class="sell-through" id="sell-through-form" aria-labelledby="sell-through-title">
+  <h4 id="sell-through-title">商品售罄率预测模拟器</h4>
+  <div class="sell-through-result">
+    <img src="assets/sell-through-cardigan.webp" alt="米棕色针织开衫示意图" width="96" height="124">
+    <div>
+      <label for="prediction">模型预测售罄率</label>
+      <output id="prediction" for="price trend match" aria-live="off">72.8%</output>
+      <meter id="prediction-meter" aria-label="模型预测售罄率" min="0" max="100" value="72.8"></meter>
+    </div>
+  </div>
+  <div class="sell-through-control">
+    <div><label for="price">商品价格</label><output id="pv" for="price" aria-live="off">399元</output></div>
+    <input id="price" type="range" min="199" max="999" value="399">
+  </div>
+  <div class="sell-through-control">
+    <div><label for="trend">流行度评分</label><output id="tv" for="trend" aria-live="off">80分</output></div>
+    <input id="trend" type="range" min="0" max="100" value="80">
+  </div>
+  <div class="sell-through-control">
+    <div><label for="match">搭配性评分</label><output id="mv" for="match" aria-live="off">75分</output></div>
+    <input id="match" type="range" min="0" max="100" value="75">
+  </div>
+  <div class="sell-through-formula">
+    <p>模型内部计算公式</p>
+    <p class="sell-through-equation"><var>y</var> = 10 + 0.35 × 流行度 + 0.65 × 搭配性 − 0.035 × 价格</p>
+  </div>
+  <small>人工设定演示参数，并非真实训练结果。真正的机器学习通过训练数据和目标函数估计参数。事后验证命中率并自动学习权重是款式评分平台可探索的方向。</small>
+  <button id="sell-through-reset" type="button">重置实验</button>
+</form>
+<h3>学习方式</h3><p>Supervised Learning 监督学习：有标签，例如销量预测。Unsupervised Learning 无监督学习：无预先标签，例如客群聚类。Reinforcement Learning 强化学习：通过环境奖励学习策略，例如库存分配。Self-supervised Learning 自监督学习：从数据自身构造学习目标。</p><h2>五、神经网络 NN</h2><p>设计灵感部分来自生物神经元，并非完整复制大脑。</p>
 <figure class="lesson-diagram">
 <figcaption>一个神经元如何处理输入</figcaption>
 <div class="lesson-diagram-row linked">
@@ -274,7 +331,49 @@
   <p><button type="submit">提交并查看解析</button> <button type="reset">重新答题</button></p>
   <p id="lesson1-review-score" class="result" role="status"></p>
 </form>
-</article></div></main><script>const names=["AI 的前世今生", "大语言模型是如何思考的", "Token 与上下文窗口", "AI 是如何被训练出来的", "AI 的幻觉与能力边界", "多模态 AI 与模型生态", "Prompt 提示词工程", "API 接口", "AI 应用的技术结构", "RAG 检索增强生成", "AI 编程与软件开发", "从 Demo 到真实产品", "什么是真正的 Agent", "Agent 的核心组成", "Tool Calling 工具调用", "Workflow 工作流", "MCP 与 A2A 协议", "Multi-Agent 多智能体", "企业级 AI 整体架构", "企业系统如何打通", "AI 如何理解企业数据", "AI 平台与模型管理", "企业 AI 安全与治理", "企业 AI 建设成本", "AI 业务场景识别", "AI 产品设计方法论", "AI 项目价值评估", "AI+供应链", "AI 解决方案营销", "企业 AI 转型战略"];function show(n){home.hidden=n!==0;lesson.hidden=n!==1;pending.hidden=n<2;if(n>1)pendingTitle.textContent='第'+n+'讲 · '+names[n-1];window.scrollTo(0,0)}function predict(){let p=+price.value,t=+trend.value,m=+match.value;pv.textContent=p+'元';tv.textContent=t+'分';mv.textContent=m+'分';prediction.textContent=Math.max(0,Math.min(100,10+.35*t+.65*m-.035*p)).toFixed(1)+'%'}let step=3;const seq=['今天','门店','销售额','较','昨日','增长','了','20%','，','建议','重点','关注','畅销款','库存','。'];function renderTokens(){tokens.textContent=seq.slice(0,step).join(' ')}function nextToken(){step=Math.min(seq.length,step+1);renderTokens()}function copyPrompt(i){let el=document.getElementById('prompt'+i);el.select();try{document.execCommand('copy')}catch(e){}}function complete(){localStorage.setItem('aiDone','1');updateProgress()}function updateProgress(){let n=localStorage.getItem('aiDone')?1:0;progress.value=n;progressText.textContent='已完成 '+n+' / 30 讲'}for(let id of ['essay','notes']){let el=document.getElementById(id);el.value=localStorage.getItem('ai_'+id)||'';el.oninput=()=>localStorage.setItem('ai_'+id,el.value)}const qs=[["AI、ML、DL 的关系？", ["DL 属于 ML，ML 属于 AI", "AI 属于 DL", "完全独立"], 0, "AI 是领域，ML 是方法，DL 是分支。"], ["机器学习与规则编程的区别？", ["一定联网", "通过数据学习参数", "无需人为设计"], 1, "机器学习通过训练估计参数。"], ["深度学习的深度指？", ["深刻思想", "企业知识", "多层计算结构"], 2, "深度指网络层级。"], ["历史商品数据与实际销量训练模型属于？", ["监督学习", "无监督学习", "强化学习"], 0, "实际销量是标签。"], ["生成式 AI 与预测类 AI 的区别？", ["一定更准确", "生成新内容 vs 预测值或类别", "预测不需要数据"], 1, "任务目标不同。"], ["GPT 基础训练任务之一？", ["逐字存储互联网", "连接所有企业系统", "预测下一个词元"], 2, "自回归下一词元预测。"], ["采购 LLM API 就能操作 SAP？", ["不能，还需工具接口权限和执行机制", "可以自动理解系统", "只需 Prompt"], 0, "模型接入不等于系统打通。"], ["最符合 Agent 特征？", ["生成商品描述", "选择工具读取库存检查并提交审批", "固定公式计算"], 1, "围绕目标选择行动并反馈。"], ["固定折扣计算优先考虑？", ["训练 LLM", "多智能体", "传统程序或规则引擎"], 2, "确定性规则适合程序。"], ["企业 AI 平台合理思路？", ["组合规则、预测模型、LLM、Agent", "一个 LLM 替代所有系统", "购买足够多 Agent"], 0, "按业务选择技术并配套治理。"]];quiz.innerHTML=qs.map((q,i)=>`<p><b>${i+1}. ${q[0]}</b></p>${q[1].map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${'ABC'[j]}. ${o}</label>`).join('')}<div class="result" id="r${i}"></div>`).join('');function grade(){let s=0;qs.forEach((q,i)=>{let a=document.querySelector('input[name=q'+i+']:checked');let ok=a&&+a.value===q[2];if(ok)s+=10;document.getElementById('r'+i).textContent=(ok?'正确':'正确答案：'+'ABC'[q[2]])+' · '+q[3]});score.textContent='成绩 '+s+'/100 · '+(s>=80?'通过':'建议复习')};predict();renderTokens();updateProgress();
+</article></div></main><script>const names=["AI 的前世今生", "大语言模型是如何思考的", "Token 与上下文窗口", "AI 是如何被训练出来的", "AI 的幻觉与能力边界", "多模态 AI 与模型生态", "Prompt 提示词工程", "API 接口", "AI 应用的技术结构", "RAG 检索增强生成", "AI 编程与软件开发", "从 Demo 到真实产品", "什么是真正的 Agent", "Agent 的核心组成", "Tool Calling 工具调用", "Workflow 工作流", "MCP 与 A2A 协议", "Multi-Agent 多智能体", "企业级 AI 整体架构", "企业系统如何打通", "AI 如何理解企业数据", "AI 平台与模型管理", "企业 AI 安全与治理", "企业 AI 建设成本", "AI 业务场景识别", "AI 产品设计方法论", "AI 项目价值评估", "AI+供应链", "AI 解决方案营销", "企业 AI 转型战略"];function show(n){home.hidden=n!==0;lesson.hidden=n!==1;pending.hidden=n<2;if(n>1)pendingTitle.textContent='第'+n+'讲 · '+names[n-1];window.scrollTo(0,0)}
+const simulator = document.getElementById('sell-through-form');
+const priceInput = document.getElementById('price');
+const trendInput = document.getElementById('trend');
+const matchInput = document.getElementById('match');
+const priceOutput = document.getElementById('pv');
+const trendOutput = document.getElementById('tv');
+const matchOutput = document.getElementById('mv');
+const predictionOutput = document.getElementById('prediction');
+const predictionMeter = document.getElementById('prediction-meter');
+
+function predict() {
+  const price = priceInput.valueAsNumber;
+  const trend = trendInput.valueAsNumber;
+  const match = matchInput.valueAsNumber;
+  const estimate = 10 + 0.35 * trend + 0.65 * match - 0.035 * price;
+  const percent = Math.max(0, Math.min(100, estimate)).toFixed(1);
+  priceOutput.value = price + '元';
+  trendOutput.value = trend + '分';
+  matchOutput.value = match + '分';
+  priceInput.setAttribute('aria-valuetext', priceOutput.value);
+  trendInput.setAttribute('aria-valuetext', trendOutput.value);
+  matchInput.setAttribute('aria-valuetext', matchOutput.value);
+  predictionOutput.value = percent + '%';
+  predictionMeter.value = Number(percent);
+}
+
+simulator.addEventListener('input', predict);
+document.getElementById('sell-through-reset').addEventListener('click', () => {
+  simulator.reset();
+  predict();
+});
+
+function openSellThroughExperiment() {
+  if (location.hash === '#sell-through') {
+    show(1);
+    document.getElementById('sell-through').scrollIntoView();
+  }
+}
+window.addEventListener('hashchange', openSellThroughExperiment);
+openSellThroughExperiment();
+
+let step=3;const seq=['今天','门店','销售额','较','昨日','增长','了','20%','，','建议','重点','关注','畅销款','库存','。'];function renderTokens(){tokens.textContent=seq.slice(0,step).join(' ')}function nextToken(){step=Math.min(seq.length,step+1);renderTokens()}function copyPrompt(i){let el=document.getElementById('prompt'+i);el.select();try{document.execCommand('copy')}catch(e){}}function complete(){localStorage.setItem('aiDone','1');updateProgress()}function updateProgress(){let n=localStorage.getItem('aiDone')?1:0;progress.value=n;progressText.textContent='已完成 '+n+' / 30 讲'}for(let id of ['essay','notes']){let el=document.getElementById(id);el.value=localStorage.getItem('ai_'+id)||'';el.oninput=()=>localStorage.setItem('ai_'+id,el.value)}const qs=[["AI、ML、DL 的关系？", ["DL 属于 ML，ML 属于 AI", "AI 属于 DL", "完全独立"], 0, "AI 是领域，ML 是方法，DL 是分支。"], ["机器学习与规则编程的区别？", ["一定联网", "通过数据学习参数", "无需人为设计"], 1, "机器学习通过训练估计参数。"], ["深度学习的深度指？", ["深刻思想", "企业知识", "多层计算结构"], 2, "深度指网络层级。"], ["历史商品数据与实际销量训练模型属于？", ["监督学习", "无监督学习", "强化学习"], 0, "实际销量是标签。"], ["生成式 AI 与预测类 AI 的区别？", ["一定更准确", "生成新内容 vs 预测值或类别", "预测不需要数据"], 1, "任务目标不同。"], ["GPT 基础训练任务之一？", ["逐字存储互联网", "连接所有企业系统", "预测下一个词元"], 2, "自回归下一词元预测。"], ["采购 LLM API 就能操作 SAP？", ["不能，还需工具接口权限和执行机制", "可以自动理解系统", "只需 Prompt"], 0, "模型接入不等于系统打通。"], ["最符合 Agent 特征？", ["生成商品描述", "选择工具读取库存检查并提交审批", "固定公式计算"], 1, "围绕目标选择行动并反馈。"], ["固定折扣计算优先考虑？", ["训练 LLM", "多智能体", "传统程序或规则引擎"], 2, "确定性规则适合程序。"], ["企业 AI 平台合理思路？", ["组合规则、预测模型、LLM、Agent", "一个 LLM 替代所有系统", "购买足够多 Agent"], 0, "按业务选择技术并配套治理。"]];quiz.innerHTML=qs.map((q,i)=>`<p><b>${i+1}. ${q[0]}</b></p>${q[1].map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${'ABC'[j]}. ${o}</label>`).join('')}<div class="result" id="r${i}"></div>`).join('');function grade(){let s=0;qs.forEach((q,i)=>{let a=document.querySelector('input[name=q'+i+']:checked');let ok=a&&+a.value===q[2];if(ok)s+=10;document.getElementById('r'+i).textContent=(ok?'正确':'正确答案：'+'ABC'[q[2]])+' · '+q[3]});score.textContent='成绩 '+s+'/100 · '+(s>=80?'通过':'建议复习')};predict();renderTokens();updateProgress();
 const lessonReview = document.getElementById('lesson1-review');
 const lessonReviewScore = document.getElementById('lesson1-review-score');
 const lessonReviewFeedback = lessonReview.querySelectorAll('[data-feedback]');
