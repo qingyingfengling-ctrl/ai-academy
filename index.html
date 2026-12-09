@@ -715,43 +715,13 @@ C款：销量150件，库存20件。
 </header>
 
 <div class="course-recap handout" id="lesson-02-comic">
-  <h2>一次 AI 追单建议的诞生</h2>
-  <p class="course-comic-subtitle">走进大语言模型的内部世界</p>
-  <ol class="course-comic" aria-label="八幕教学漫画">
-    <li><figure>
-      <img src="assets/lesson-02/recap/01-question.webp" width="763" height="504" loading="lazy" alt="服装公司办公室里，戴眼镜的商品经理对照销量表和白衬衫样衣向屏幕提问。蓝边小机器人邀请她走进模型内部。">
-      <figcaption><strong>第一幕 · 白衬衫要追单吗？</strong><span>商品经理拿出销量表。机器人老师说：「先看看你的问题会经过哪些步骤。」</span></figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/02-tokenization.webp" width="763" height="504" loading="lazy" alt="文字积木进入传送带的分词机器，出来时成为大小不一的片段，各自带着编号。">
-      <figcaption><strong>第二幕 · Tokenization（分词）</strong><span>传送带把输入切成 Token（词元）并编号。词元可以是完整词，也可以是词的一部分或标点。</span></figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/03-embedding.webp" width="763" height="508" loading="lazy" alt="商品经理和机器人来到立体坐标空间，衬衫和毛衣的示意点靠近，货车的示意点在远处。">
-      <figcaption><strong>第三幕 · Embedding（向量嵌入）</strong><span>编号取得一组可计算的数字。这里用三维场景表现关系，真实向量通常有更多维。</span></figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/04-attention.webp" width="763" height="508" loading="lazy" alt="机器人拿着放大镜，不同粗细的连线指向库存和货品线索，半透明屏障遮住未来位置。">
-      <figcaption><strong>第四幕 · Attention（注意力）</strong><span>机器人演示不同线索如何加权。权重由当前输入和学到的参数算出；未来位置被遮住。</span></figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/05-transformer.webp" width="763" height="504" loading="lazy" alt="两位主角穿过多层加工中心，表示信息的发光积木依次经过互联工位和各自的加工台。">
-      <figcaption><strong>第五幕 · Transformer（变换器）</strong><span>注意力工位汇集信息，Feed-Forward Network（前馈网络）加工每个位置的表示。这样的模块重复多层。</span></figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/06-prediction.webp" width="763" height="504" loading="lazy" alt="概率机器在多枚候选积木中选择其一，接到句子末尾，传送带再把新句子送回机器。">
-      <figcaption><strong>第六幕 · Next Token Prediction（下一词元预测）</strong><span>示例里「建议」60%、「暂不」40%，均为教学示意。选一块接回句子，再预测下一块。</span></figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/07-training-inference.webp" width="763" height="508" loading="lazy" alt="分画面对照：左边依据练习反馈调节旋钮，右边旋钮固定，商品经理输入问题后收到回答。">
-      <figcaption><strong>第七幕 · Training（训练）和 Inference（推理）</strong><span>训练根据误差调整 Parameters（参数）。正常推理使用已有参数；补充库存表会改变输入。</span></figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/08-review.webp" width="763" height="508" loading="lazy" alt="回到服装办公室，商品经理与机器人核对销量、库存、供应商交期及订货约束，采购单还没批准。">
-      <figcaption><strong>第八幕 · 回到办公室，先核对再决定</strong><span>AI 给出初步建议。商品经理核对销量、库存、供应商交期和起订量，证据不足就先补齐，再决定是否下单。</span></figcaption>
-    </figure></li>
-  </ol>
-  <p class="course-comic-note"><small>机器人是教学叙事中的引导角色。厂房与概率机器是模型计算的视觉比喻。</small></p>
+  <h2>本讲导读漫画：一次 AI 追单建议的诞生</h2>
+  <figure class="handout-figure">
+    <a class="course-recap-original" href="assets/lesson-02/course-intro-original.png" target="_blank" rel="noopener" aria-label="打开第二讲高清漫画原图，可放大查看">
+      <img src="assets/lesson-02/course-intro-original.png" width="1536" height="1024" loading="lazy" alt="第二讲导读漫画：商品经理向 AI 咨询白衬衫追单，经过分词、向量嵌入、注意力、多层变换与下一词元预测，理解训练、推理及核对业务数据的重要性。">
+    </a>
+    <figcaption>点击打开高清原图，手机上可用双指放大。漫画中的概率、库存和追单数量均为教学示意。</figcaption>
+  </figure>
 </div>
 
 <h2>一、什么是大语言模型？</h2>
