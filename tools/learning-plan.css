@@ -1,0 +1,18 @@
+.learning-plan{scroll-margin-top:12px}
+.learning-plan-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 16px}
+.learning-plan label{display:block;font-weight:600}
+.learning-plan select{
+  display:block;width:100%;margin-top:4px;padding:8px 10px;min-height:44px;
+  color:inherit;background:#fff;border:1px solid #cbd5e1;border-radius:8px;font:inherit
+}
+.learning-plan textarea{display:block;margin-top:4px;min-height:0;resize:vertical}
+.learning-plan-result{border-top:1px solid #e2e7ef;margin-top:20px;padding-top:6px}
+.learning-plan-result ol{padding-left:1.5em}
+.learning-plan-result li{margin-bottom:6px}
+.learning-plan a{color:#245b99;text-underline-offset:3px}
+.learning-plan-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:8px}
+.learning-plan :is(button,select,textarea,a,summary):focus-visible{outline:2px solid #285eac;outline-offset:3px}
+@media(max-width:760px){
+  .learning-plan-fields{grid-template-columns:1fr;gap:10px}
+  .learning-plan{scroll-margin-top:0}
+}
