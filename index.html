@@ -134,7 +134,17 @@
     </ul>
   </header>
 
-  <h2>一、AI 的知识地图</h2>
+  <div class="course-recap handout" id="lesson-01-comic">
+  <h2>本讲导读漫画：AI 的前世今生</h2>
+  <figure class="handout-figure">
+    <a class="course-recap-original" href="assets/lesson-01/course-recap-original.png" target="_blank" rel="noopener" aria-label="新标签页打开第一讲蓝色原版大漫画">
+      <img src="assets/lesson-01/course-recap-original.png" width="1536" height="1024" loading="lazy" alt="第一讲原版蓝色漫画，回顾 AI 的定义、重要术语及关系、发展历史、神经网络、深度学习、生成式 AI 和智能体">
+    </a>
+    <figcaption>原版全讲漫画。点开图片可查看完整尺寸。漫画为简化示意，其中商业案例及量化说法未经核实，不作为事实依据。</figcaption>
+  </figure>
+</div>
+
+<h2>一、AI 的知识地图</h2>
   <p>现在市场上经常出现 AI、ML、DL、GenAI、LLM、Agent 这些名词。它们并不是六种平行的技术，而是存在包含、交叉和应用层面的关系。</p>
   <figure class="lesson-diagram">
     <div class="lesson-layer slate"><strong>Artificial Intelligence 人工智能</strong>
@@ -683,15 +693,6 @@ C款：销量150件，库存20件。
   <p><button type="submit">提交并查看解析</button> <button type="reset">重新答题</button></p>
   <p id="lesson1-review-score" class="result" role="status"></p>
 </form>
-<div class="course-recap handout" id="lesson-01-comic">
-  <h2>本讲回顾漫画：AI 的前世今生</h2>
-  <figure class="handout-figure">
-    <a class="course-recap-original" href="assets/lesson-01/course-recap-original.png" target="_blank" rel="noopener" aria-label="新标签页打开第一讲蓝色原版大漫画">
-      <img src="assets/lesson-01/course-recap-original.png" width="1536" height="1024" loading="lazy" alt="第一讲原版蓝色漫画，回顾 AI 的定义、重要术语及关系、发展历史、神经网络、深度学习、生成式 AI 和智能体">
-    </a>
-    <figcaption>原版全讲漫画。点开图片可查看完整尺寸。漫画为简化示意，其中商业案例及量化说法未经核实，不作为事实依据。</figcaption>
-  </figure>
-</div>
 </article></div><div id="lesson-two" hidden>
 <article>
 <div class="handout" id="lesson-02">
@@ -712,6 +713,46 @@ C款：销量150件，库存20件。
     <li>用可重复的业务样本比较 GPT 和 Claude，并设计可审核的追单建议流程。</li>
   </ul>
 </header>
+
+<div class="course-recap handout" id="lesson-02-comic">
+  <h2>一次 AI 追单建议的诞生</h2>
+  <p class="course-comic-subtitle">走进大语言模型的内部世界</p>
+  <ol class="course-comic" aria-label="八幕教学漫画">
+    <li><figure>
+      <img src="assets/lesson-02/recap/01-question.webp" width="763" height="504" loading="lazy" alt="服装公司办公室里，戴眼镜的商品经理对照销量表和白衬衫样衣向屏幕提问。蓝边小机器人邀请她走进模型内部。">
+      <figcaption><strong>第一幕 · 白衬衫要追单吗？</strong><span>商品经理拿出销量表。机器人老师说：「先看看你的问题会经过哪些步骤。」</span></figcaption>
+    </figure></li>
+    <li><figure>
+      <img src="assets/lesson-02/recap/02-tokenization.webp" width="763" height="504" loading="lazy" alt="文字积木进入传送带的分词机器，出来时成为大小不一的片段，各自带着编号。">
+      <figcaption><strong>第二幕 · Tokenization（分词）</strong><span>传送带把输入切成 Token（词元）并编号。词元可以是完整词，也可以是词的一部分或标点。</span></figcaption>
+    </figure></li>
+    <li><figure>
+      <img src="assets/lesson-02/recap/03-embedding.webp" width="763" height="508" loading="lazy" alt="商品经理和机器人来到立体坐标空间，衬衫和毛衣的示意点靠近，货车的示意点在远处。">
+      <figcaption><strong>第三幕 · Embedding（向量嵌入）</strong><span>编号取得一组可计算的数字。这里用三维场景表现关系，真实向量通常有更多维。</span></figcaption>
+    </figure></li>
+    <li><figure>
+      <img src="assets/lesson-02/recap/04-attention.webp" width="763" height="508" loading="lazy" alt="机器人拿着放大镜，不同粗细的连线指向库存和货品线索，半透明屏障遮住未来位置。">
+      <figcaption><strong>第四幕 · Attention（注意力）</strong><span>机器人演示不同线索如何加权。权重由当前输入和学到的参数算出；未来位置被遮住。</span></figcaption>
+    </figure></li>
+    <li><figure>
+      <img src="assets/lesson-02/recap/05-transformer.webp" width="763" height="504" loading="lazy" alt="两位主角穿过多层加工中心，表示信息的发光积木依次经过互联工位和各自的加工台。">
+      <figcaption><strong>第五幕 · Transformer（变换器）</strong><span>注意力工位汇集信息，Feed-Forward Network（前馈网络）加工每个位置的表示。这样的模块重复多层。</span></figcaption>
+    </figure></li>
+    <li><figure>
+      <img src="assets/lesson-02/recap/06-prediction.webp" width="763" height="504" loading="lazy" alt="概率机器在多枚候选积木中选择其一，接到句子末尾，传送带再把新句子送回机器。">
+      <figcaption><strong>第六幕 · Next Token Prediction（下一词元预测）</strong><span>示例里「建议」60%、「暂不」40%，均为教学示意。选一块接回句子，再预测下一块。</span></figcaption>
+    </figure></li>
+    <li><figure>
+      <img src="assets/lesson-02/recap/07-training-inference.webp" width="763" height="508" loading="lazy" alt="分画面对照：左边依据练习反馈调节旋钮，右边旋钮固定，商品经理输入问题后收到回答。">
+      <figcaption><strong>第七幕 · Training（训练）和 Inference（推理）</strong><span>训练根据误差调整 Parameters（参数）。正常推理使用已有参数；补充库存表会改变输入。</span></figcaption>
+    </figure></li>
+    <li><figure>
+      <img src="assets/lesson-02/recap/08-review.webp" width="763" height="508" loading="lazy" alt="回到服装办公室，商品经理与机器人核对销量、库存、供应商交期及订货约束，采购单还没批准。">
+      <figcaption><strong>第八幕 · 回到办公室，先核对再决定</strong><span>AI 给出初步建议。商品经理核对销量、库存、供应商交期和起订量，证据不足就先补齐，再决定是否下单。</span></figcaption>
+    </figure></li>
+  </ol>
+  <p class="course-comic-note"><small>机器人是教学叙事中的引导角色。厂房与概率机器是模型计算的视觉比喻。</small></p>
+</div>
 
 <h2>一、什么是大语言模型？</h2>
 <p>想象手机输入「天气有点冷，出门记得」，键盘建议「穿外套」。一个 <strong>Language Model（语言模型）</strong>学习语言或符号序列中的规律，可以对某个后续片段赋予概率。<strong>Large Language Model（大语言模型，LLM）</strong>通常通过大量数据和计算训练，参数规模较大；「大」没有统一的参数门槛。本讲聚焦能逐步生成文本的一类模型。</p>
@@ -896,45 +937,6 @@ C款：销量150件，库存20件。
   <li>Anthropic，2024。用于理解 Claude 3 系列按版本披露能力和评估的方式。<a href="https://www.anthropic.com/news/claude-3-family">Claude 3 系列官方发布与模型卡入口</a></li>
   <li>OpenAI。真实分词器的编码与词表可随模型变化。<a href="https://github.com/openai/tiktoken">tiktoken 分词器官方项目</a></li>
 </ul>
-</div>
-<div class="course-recap handout" id="lesson-02-comic">
-  <h2>一次 AI 追单建议的诞生</h2>
-  <p class="course-comic-subtitle">走进大语言模型的内部世界</p>
-  <ol class="course-comic" aria-label="八幕教学漫画">
-    <li><figure>
-      <img src="assets/lesson-02/recap/01-question.webp" width="763" height="504" loading="lazy" alt="服装公司办公室里，戴眼镜的商品经理对照销量表和白衬衫样衣向屏幕提问。蓝边小机器人邀请她走进模型内部。">
-      <figcaption><strong>第一幕 · 白衬衫要追单吗？</strong><span>商品经理拿出销量表。机器人老师说：「先看看你的问题会经过哪些步骤。」</span></figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/02-tokenization.webp" width="763" height="504" loading="lazy" alt="文字积木进入传送带的分词机器，出来时成为大小不一的片段，各自带着编号。">
-      <figcaption><strong>第二幕 · Tokenization（分词）</strong><span>传送带把输入切成 Token（词元）并编号。词元可以是完整词，也可以是词的一部分或标点。</span></figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/03-embedding.webp" width="763" height="508" loading="lazy" alt="商品经理和机器人来到立体坐标空间，衬衫和毛衣的示意点靠近，货车的示意点在远处。">
-      <figcaption><strong>第三幕 · Embedding（向量嵌入）</strong><span>编号取得一组可计算的数字。这里用三维场景表现关系，真实向量通常有更多维。</span></figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/04-attention.webp" width="763" height="508" loading="lazy" alt="机器人拿着放大镜，不同粗细的连线指向库存和货品线索，半透明屏障遮住未来位置。">
-      <figcaption><strong>第四幕 · Attention（注意力）</strong><span>机器人演示不同线索如何加权。权重由当前输入和学到的参数算出；未来位置被遮住。</span></figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/05-transformer.webp" width="763" height="504" loading="lazy" alt="两位主角穿过多层加工中心，表示信息的发光积木依次经过互联工位和各自的加工台。">
-      <figcaption><strong>第五幕 · Transformer（变换器）</strong><span>注意力工位汇集信息，Feed-Forward Network（前馈网络）加工每个位置的表示。这样的模块重复多层。</span></figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/06-prediction.webp" width="763" height="504" loading="lazy" alt="概率机器在多枚候选积木中选择其一，接到句子末尾，传送带再把新句子送回机器。">
-      <figcaption><strong>第六幕 · Next Token Prediction（下一词元预测）</strong><span>示例里「建议」60%、「暂不」40%，均为教学示意。选一块接回句子，再预测下一块。</span></figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/07-training-inference.webp" width="763" height="508" loading="lazy" alt="分画面对照：左边依据练习反馈调节旋钮，右边旋钮固定，商品经理输入问题后收到回答。">
-      <figcaption><strong>第七幕 · Training（训练）和 Inference（推理）</strong><span>训练根据误差调整 Parameters（参数）。正常推理使用已有参数；补充库存表会改变输入。</span></figcaption>
-    </figure></li>
-    <li><figure>
-      <img src="assets/lesson-02/recap/08-review.webp" width="763" height="508" loading="lazy" alt="回到服装办公室，商品经理与机器人核对销量、库存、供应商交期及订货约束，采购单还没批准。">
-      <figcaption><strong>第八幕 · 回到办公室，先核对再决定</strong><span>AI 给出初步建议。商品经理核对销量、库存、供应商交期和起订量，证据不足就先补齐，再决定是否下单。</span></figcaption>
-    </figure></li>
-  </ol>
-  <p class="course-comic-note"><small>机器人是教学叙事中的引导角色。厂房与概率机器是模型计算的视觉比喻。</small></p>
 </div>
 </article>
 </div>
