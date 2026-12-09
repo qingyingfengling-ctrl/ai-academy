@@ -1,0 +1,34 @@
+#lesson-two .llm-opening img{display:block;width:min(100%,560px);height:auto;margin-inline:auto}
+#lesson-two .llm-opening figcaption{text-align:center}
+#lesson-two .handout-figure > img{max-width:100%;height:auto}
+#lesson-two .llm-embedding svg{max-width:520px;margin:auto}
+#lesson-two .llm-embedding text{font-size:17px}
+#lesson-two .llm-lab{background:#f8fafd}
+#lesson-two .llm-lab > label:not(.llm-check){display:block;font-weight:600;margin-top:8px}
+#lesson-two .llm-lab input[type=text],#lesson-two .llm-lab select{width:100%;font:inherit;color:inherit;background:#fff;border:1px solid #aebed1;border-radius:8px;padding:7px 10px}
+#lesson-two .llm-token-pieces{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0}
+#lesson-two .llm-token-pieces span{display:inline-block;max-width:100%;padding:2px 8px;background:#e4edf9;color:#1b426e;border-radius:5px;overflow-wrap:anywhere}
+#lesson-two .llm-token-pieces span:nth-child(even){background:#e2f2eb;color:#22583f}
+#lesson-two .llm-bars{margin-top:12px}
+#lesson-two .llm-bars > div{display:grid;grid-template-columns:5rem minmax(0,1fr) 5.5rem;gap:8px;align-items:center;font-size:14px}
+#lesson-two .llm-bars meter{width:100%;height:16px}
+#lesson-two .llm-bars meter::-webkit-meter-optimum-value{background:#4d83bc}
+#lesson-two .llm-bars meter::-moz-meter-bar{background:#4d83bc}
+#lesson-two .llm-next-options{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#lesson-two .llm-next-options button,#lesson-two #llm-next-reset{background:#e4edf9;color:#1b426e}
+#lesson-two .llm-next-options button:hover,#lesson-two #llm-next-reset:hover{background:#d4e3f7}
+#lesson-two .llm-check{display:block;padding:8px 0}
+#lesson-two fieldset{min-width:0;margin:14px 0;border:1px solid #e2e7ef;border-radius:8px}
+#lesson-two legend{font-weight:700;color:#345b85}
+#lesson-two input[type=radio],#lesson-two input[type=checkbox]{accent-color:#285eac}
+#lesson-two :is(button,input,select,textarea,a,summary):focus-visible{outline:2px solid #285eac;outline-offset:3px}
+#lesson-two .llm-quiz-actions{display:flex;flex-wrap:wrap;gap:6px}
+#lesson-two a{color:#245b99}
+#lesson-two #llm-completion-status:empty{display:none}
+#lesson-two .llm-comic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#lesson-two .llm-comic img{display:block;width:100%;height:auto}
+#lesson-two .llm-comic span{display:block;margin-top:5px;font-size:14px}
+@media(max-width:520px){
+  #lesson-two .llm-comic{grid-template-columns:1fr}
+  #lesson-two .llm-bars > div{grid-template-columns:4.3rem minmax(0,1fr) 4.3rem}
+}
