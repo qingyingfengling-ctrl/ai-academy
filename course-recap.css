@@ -1,0 +1,16 @@
+.course-recap{margin-top:30px;border-top:1px solid #e2e7ef}
+.course-recap .course-recap-original{display:block;line-height:0}
+.course-recap img{display:block;width:100%;height:auto}
+.course-recap-panels{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;
+  list-style:none;padding:0;margin:16px 0
+}
+.course-recap-panels li{min-width:0}
+.course-recap-panels figure{
+  margin:0;height:100%;overflow:hidden;border:1px solid #d5e2ef;
+  border-radius:12px;background:#f5f9fe
+}
+.course-recap-panels img{border-radius:0}
+.course-recap-panels figure > figcaption{margin:0;padding:12px;color:#24364b}
+.course-recap-panels strong{display:block;margin-bottom:4px;color:#254d85;font-size:16px}
+@media(max-width:520px){.course-recap-panels{grid-template-columns:1fr}}
