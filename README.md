@@ -20,8 +20,8 @@ AI Academy 是面向非技术背景的企业数字化与 AI 应用从业者的�
 
 ### 当前功能
 
-- **两讲已上线。** [第一讲《AI 的前世今生》](https://qingyingfengling-ctrl.github.io/ai-academy/#lesson-handout)讲解 AI 的发展、主要技术概念和商业场景。[第二讲《大语言模型是如何思考的》](https://qingyingfengling-ctrl.github.io/ai-academy/#lesson-02)讲解分词、向量嵌入、注意力、生成与训练。目录共规划 30 讲，其余 28 讲为占位。
-- **图文和互动学习。** 两讲均有导读漫画和案例。实验包括商品售罄率模拟、分词、注意力与下一词元预测。实验使用教学示意规则或数据。
+- **三讲已上线。** [第一讲《AI 的前世今生》](https://qingyingfengling-ctrl.github.io/ai-academy/#lesson-handout)讲解 AI 的发展、主要技术概念和商业场景。[第二讲《大语言模型是如何思考的》](https://qingyingfengling-ctrl.github.io/ai-academy/#lesson-02)讲解分词、向量嵌入、注意力、生成与训练。[第三讲《Token 与上下文窗口》](https://qingyingfengling-ctrl.github.io/ai-academy/#lesson-03)练习词元计量、窗口预算和证据交接。目录共规划 30 讲，其余 27 讲为占位。
+- **图文和互动学习。** 已上线课程均有导读漫画和案例。实验包括商品售罄率模拟、分词、注意力与下一词元预测。实验使用教学示意规则或数据。
 - **测验与学习记录。** 有计分、逐题解析、学习心得和课程完成标记。第二讲提供外部课程打卡。进度、心得和部分测验记录保存在当前浏览器；第一讲课堂考试的成绩刷新后不会保留。
 - **桌面与移动端。** 桌面使用侧栏，手机使用紧凑导航和可展开目录。漫画支持点击打开高清原图。
 
@@ -31,13 +31,13 @@ AI Academy 是面向非技术背景的企业数字化与 AI 应用从业者的�
 | --- | --- |
 | 页面与导航 | `index.html` 承载首页、课程目录和课程正文。 |
 | 样式与交互 | 原生 HTML、CSS 和 JavaScript。第二讲的样式和脚本位于 `lessons/`，移动导航和漫画样式位于根目录。 |
-| 素材 | `assets/lesson-01/` 和 `assets/lesson-02/` 存放课程图片与漫画。 |
+| 素材 | 各讲的课程图片与漫画存放在 `assets/lesson-*/`。 |
 | 数据 | 使用浏览器 `localStorage` 保存部分学习记录，目前无服务器端用户数据存储。 |
 | 部署 | GitHub Pages 静态托管。无需安装运行时包、配置 API 密钥或执行构建。 |
 
 ### 使用方式
 
-**在线学习。** 打开 [在线 Demo](https://qingyingfengling-ctrl.github.io/ai-academy/)，从课程目录选择第一讲或第二讲，按需完成互动实验和测验。学习记录与浏览器的站点数据绑定，换设备、换浏览器或清除站点数据时不会带走这些记录。
+**在线学习。** 打开 [在线 Demo](https://qingyingfengling-ctrl.github.io/ai-academy/)，从课程目录选择已上线课程，按需完成互动实验和测验。学习记录与浏览器的站点数据绑定，换设备、换浏览器或清除站点数据时不会带走这些记录。
 
 **本地运行。** 将仓库克隆到本地，用 Python 3 启动静态文件服务器：
 
@@ -75,8 +75,8 @@ The project addresses three learning barriers:
 
 ### Current features
 
-- **Two lessons are available.** [Lesson 1: The Evolution of Artificial Intelligence](https://qingyingfengling-ctrl.github.io/ai-academy/#lesson-handout) covers the history and major concepts of AI. [Lesson 2: How Do Large Language Models Work?](https://qingyingfengling-ctrl.github.io/ai-academy/#lesson-02) covers tokenization, embeddings, attention, generation, and training. The 30-lesson outline includes 28 placeholders.
-- **Illustrated and interactive learning.** Both lessons include introductory comics and practical examples. Browser-based demonstrations cover sell-through prediction, tokenization, attention, and next-token prediction. They use illustrative rules or data.
+- **Three lessons are available.** [Lesson 1: The Evolution of Artificial Intelligence](https://qingyingfengling-ctrl.github.io/ai-academy/#lesson-handout) covers the history and major concepts of AI. [Lesson 2: How Do Large Language Models Work?](https://qingyingfengling-ctrl.github.io/ai-academy/#lesson-02) covers tokenization, embeddings, attention, generation, and training. [Lesson 3: Tokens and Context Windows](https://qingyingfengling-ctrl.github.io/ai-academy/#lesson-03) covers token measurement, context budgeting, and evidence handoffs. The 30-lesson outline includes 27 placeholders.
+- **Illustrated and interactive learning.** Published lessons include introductory comics and practical examples. Browser-based demonstrations cover sell-through prediction, tokenization, attention, and next-token prediction. They use illustrative rules or data.
 - **Quizzes and study records.** The site provides scoring, explanations, notes, and completion markers. Lesson 2 also offers check-ins for external learning resources. Progress, notes, and selected quiz records are stored in the current browser. The Lesson 1 classroom quiz score does not survive a page reload.
 - **Desktop and mobile layouts.** Desktop uses a sidebar. Mobile has compact navigation and an expandable course menu. Readers can click or tap the comics to open their full-resolution images.
 
@@ -86,13 +86,13 @@ The project addresses three learning barriers:
 | --- | --- |
 | Page and navigation | `index.html` contains the homepage, course outline, and lesson content. |
 | Styling and interaction | Plain HTML, CSS, and JavaScript. Lesson 2 has its own stylesheet and script under `lessons/`. Mobile navigation and comic styles are at the repository root. |
-| Assets | Course images and comics live under `assets/lesson-01/` and `assets/lesson-02/`. |
+| Assets | Course images and comics live under `assets/lesson-*/`. |
 | Data | Browser `localStorage` holds selected study records. There is currently no server-side learner data store. |
 | Deployment | Static hosting on GitHub Pages. No build, runtime package installation, or API key is required. |
 
 ### Usage
 
-**Learn online.** Open the [live demo](https://qingyingfengling-ctrl.github.io/ai-academy/) and choose either available lesson. Study records belong to the browser's site data. They do not follow the learner to a different device or browser and are lost if that site data is cleared.
+**Learn online.** Open the [live demo](https://qingyingfengling-ctrl.github.io/ai-academy/) and choose an available lesson. Study records belong to the browser's site data. They do not follow the learner to a different device or browser and are lost if that site data is cleared.
 
 **Run locally.** Clone the repository and start a static file server with Python 3:
 
