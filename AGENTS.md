@@ -166,7 +166,7 @@ ChatGPT 负责课程创作。Codex 负责让已确认的课程完整、稳定、
 - Lesson 02：ChatGPT 38/40，Codex 26/40。
 - Lesson 03：ChatGPT 39/40，Codex 18/40。
 
-详细评价记录的归档路径为 `docs/evaluation-report.md`，当前仓库尚未收录该文件。Lesson 02 的逐项评分见附录 B。
+两轮逐项评分、评估范围及最终决定见[教学质量评估记录](docs/evaluation-report.md)。Lesson 02 的课后实践案例原稿保留在附录 B。
 
 基于两轮实验及人工审核结果，用户已明确决定停止 Codex 教学内容创作能力的优化工作。此规则是用户已确认的项目决策。
 

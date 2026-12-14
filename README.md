@@ -18,6 +18,15 @@ AI Academy 是面向非技术背景的企业数字化与 AI 应用从业者的�
 - 通用示例与工作场景距离较大，学习者难以判断 AI 是否适合自己的业务问题。
 - 只看讲解缺少可操作的验证过程，对模型能力、数据要求和错误边界容易形成误判。
 
+### 项目演进与 AI 协作模式
+
+项目早期曾让 ChatGPT 与 Codex 分别创作课程，再由用户对第二讲和第三讲的实际产出进行人工评估。两轮评估之后，用户决定停止优化 Codex 的教学内容创作能力，在 V3.0 中正式分离教学创作和网站工程。
+
+- ChatGPT 负责课程设计、讲义、案例、漫画、互动实验与测验，交付完整课程资源包。
+- 用户确认资源包后，Codex 将其集成到网站，核对内容完整性和功能，维护响应式页面、学习记录及 GitHub Pages 部署。
+
+两轮评分是本项目的实际用户评价，不代表通用模型能力排名，也不能用于证明指令优化导致评分下降。 [原始评分与决策](docs/evaluation-report.md) · [开发规范 V3.0](AGENTS.md)
+
 ### 当前功能
 
 - **两讲已上线。** [第一讲《AI 的前世今生》](https://qingyingfengling-ctrl.github.io/ai-academy/#lesson-handout)讲解 AI 的发展、主要技术概念和商业场景。[第二讲《大语言模型是如何思考的》](https://qingyingfengling-ctrl.github.io/ai-academy/#lesson-02)讲解分词、向量嵌入、注意力、生成与训练。目录共规划 30 讲，其余 28 讲为占位。
@@ -72,6 +81,15 @@ The project addresses three learning barriers:
 - Definitions and tools are often taught separately, leaving learners unsure why a model answers the way it does.
 - Generic examples can make it difficult to judge whether AI fits a real business problem.
 - Reading without experimentation makes it harder to recognize what a model can do, which data it needs, and where it can be wrong.
+
+### Project evolution and AI collaboration
+
+Early in the project, ChatGPT and Codex each produced teaching materials. The project owner evaluated their actual outputs for Lessons 2 and 3, then decided to stop optimizing Codex for instructional content creation. V3.0 formalizes the separation between course authoring and website engineering.
+
+- ChatGPT designs the lessons and creates the teaching notes, cases, comics, interactive exercises, quizzes, and course resource packages.
+- After the owner approves a package, Codex integrates it into the site, checks content fidelity and functionality, and maintains responsive layouts, learning records, and GitHub Pages deployment.
+
+The scores reflect actual user evaluations for this project. They do not rank general model capability or establish that instruction optimization caused scores to fall. [Original scores and decision](docs/evaluation-report.md) · [Development guidelines V3.0](AGENTS.md)
 
 ### Current features
 
