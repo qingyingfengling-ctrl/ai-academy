@@ -1,0 +1,16 @@
+#lesson-three .context-lab{background:#f5f8fd}
+#lesson-three .context-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#lesson-three .context-fields label{min-width:0}
+#lesson-three input[type=number]{display:block;width:100%;min-height:42px;padding:5px 8px;border:1px solid #aebed1;border-radius:8px;background:#fff;color:inherit;font:inherit}
+#lesson-three textarea{display:block;margin:4px 0 12px;min-height:76px}
+#lesson-three .context-buttons,#lesson-three .context-checks{display:flex;gap:8px;flex-wrap:wrap}
+#lesson-three .context-checks{margin-bottom:12px}
+#lesson-three .context-checks label{padding:4px 10px;background:#e9f0fa;border-radius:7px}
+#lesson-three .context-budget-bar{display:flex;gap:3px;margin-bottom:10px}
+#lesson-three .context-budget-bar span{min-width:0;overflow-wrap:anywhere;border-radius:5px;padding:5px;background:#dce9fa;font-size:14px}
+#lesson-three .context-budget-bar span:nth-child(2){background:#e4f3e8}
+#lesson-three .context-budget-bar span:nth-child(3){background:#f4ead6}
+#lesson-three fieldset{min-width:0;margin:14px 0;border:1px solid #e2e7ef;border-radius:8px}
+#lesson-three legend{color:#345b85;font-weight:650}
+#lesson-three :is(a,button,input,textarea,summary):focus-visible{outline:2px solid #285eac;outline-offset:3px}
+@media(max-width:620px){#lesson-three .context-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
