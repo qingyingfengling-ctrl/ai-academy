@@ -1,6 +1,5 @@
-(() => {
-  const frame = document.getElementById('lesson-four-frame');
-  const course = document.getElementById('lesson-04');
+document.querySelectorAll('iframe[data-course-package]').forEach(frame => {
+  const course = frame.parentElement;
   let resizeObserver;
 
   function integrateLesson() {
@@ -51,6 +50,6 @@
   if (frame.contentDocument?.readyState === 'complete') integrateLesson();
 
   window.addEventListener('storage', event => {
-    if (event.key === 'AI-Academy-Lesson04-v1' || event.key === null) updateProgress();
+    if (event.key === frame.dataset.coursePackage || event.key === null) updateProgress();
   });
-})();
+});
