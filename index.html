@@ -910,11 +910,16 @@ C款：销量150件，库存20件。
 </div>
 </article>
 </div>
+<div id="lesson-03" hidden>
+<p><a href="lessons/AI-Academy-Lesson-03.html" target="_blank" rel="noopener">在新标签页打开第三讲原课件</a></p>
+<iframe data-course-package="AI-Academy-Lesson03-v3" data-src="lessons/AI-Academy-Lesson-03.html" title="第三讲：Token 与上下文窗口" allow="clipboard-write" style="display:block;width:100%;height:520px;border:0"></iframe>
+</div>
 <div id="lesson-04" hidden>
 <p><a href="lessons/AI-Academy-Lesson-04.html" target="_blank" rel="noopener">在新标签页打开第四讲原课件</a></p>
-<iframe id="lesson-four-frame" data-src="lessons/AI-Academy-Lesson-04.html" title="第四讲：AI 是如何被训练出来的？" allow="clipboard-write" style="display:block;width:100%;height:520px;border:0"></iframe>
+<iframe id="lesson-four-frame" data-course-package="AI-Academy-Lesson04-v1" data-src="lessons/AI-Academy-Lesson-04.html" title="第四讲：AI 是如何被训练出来的？" allow="clipboard-write" style="display:block;width:100%;height:520px;border:0"></iframe>
 </div>
-</main><script>const names=["AI 的前世今生", "大语言模型是如何思考的", "Token 与上下文窗口", "AI 是如何被训练出来的", "AI 的幻觉与能力边界", "多模态 AI 与模型生态", "Prompt 提示词工程", "API 接口", "AI 应用的技术结构", "RAG 检索增强生成", "AI 编程与软件开发", "从 Demo 到真实产品", "什么是真正的 Agent", "Agent 的核心组成", "Tool Calling 工具调用", "Workflow 工作流", "MCP 与 A2A 协议", "Multi-Agent 多智能体", "企业级 AI 整体架构", "企业系统如何打通", "AI 如何理解企业数据", "AI 平台与模型管理", "企业 AI 安全与治理", "企业 AI 建设成本", "AI 业务场景识别", "AI 产品设计方法论", "AI 项目价值评估", "AI+供应链", "AI 解决方案营销", "企业 AI 转型战略"];function show(n) {
+</main><script>const names=["AI 的前世今生", "大语言模型是如何思考的", "Token 与上下文窗口", "AI 是如何被训练出来的", "AI 的幻觉与能力边界", "多模态 AI 与模型生态", "Prompt 提示词工程", "API 接口", "AI 应用的技术结构", "RAG 检索增强生成", "AI 编程与软件开发", "从 Demo 到真实产品", "什么是真正的 Agent", "Agent 的核心组成", "Tool Calling 工具调用", "Workflow 工作流", "MCP 与 A2A 协议", "Multi-Agent 多智能体", "企业级 AI 整体架构", "企业系统如何打通", "AI 如何理解企业数据", "AI 平台与模型管理", "企业 AI 安全与治理", "企业 AI 建设成本", "AI 业务场景识别", "AI 产品设计方法论", "AI 项目价值评估", "AI+供应链", "AI 解决方案营销", "企业 AI 转型战略"];const coursePackageFrames = document.querySelectorAll('iframe[data-course-package]');
+function show(n) {
   const activeAnchorLesson = lessonForAnchor(location.hash.slice(1));
   if (activeAnchorLesson && activeAnchorLesson !== n) {
     history.replaceState(null, '', location.pathname + location.search);
@@ -922,11 +927,13 @@ C款：销量150件，库存20件。
   home.hidden = n !== 0;
   lesson.hidden = n !== 1;
   document.getElementById('lesson-two').hidden = n !== 2;
-  document.getElementById('lesson-04').hidden = n !== 4;
-  const fourthFrame = document.getElementById('lesson-four-frame');
-  if (n === 4 && !fourthFrame.hasAttribute('src')) fourthFrame.src = fourthFrame.dataset.src;
-  pending.hidden = n < 3 || n === 4;
-  if (n > 2 && n !== 4) pendingTitle.textContent = '第' + n + '讲 · ' + names[n - 1];
+  for (const frame of coursePackageFrames) {
+    const active = frame.parentElement.id === 'lesson-' + String(n).padStart(2, '0');
+    frame.parentElement.hidden = !active;
+    if (active && !frame.hasAttribute('src')) frame.src = frame.dataset.src;
+  }
+  pending.hidden = n < 5;
+  if (n >= 5) pendingTitle.textContent = '第' + n + '讲 · ' + names[n - 1];
   window.scrollTo(0, 0);
 }
 const simulator = document.getElementById('sell-through-form');
@@ -964,6 +971,7 @@ document.getElementById('sell-through-reset').addEventListener('click', () => {
 function lessonForAnchor(anchor) {
   if (anchor === 'lesson-handout' || anchor === 'sell-through' || anchor === 'lesson-01-comic') return 1;
   if (anchor === 'lesson-02' || anchor === 'llm-sources' || anchor === 'lesson-02-comic') return 2;
+  if (anchor === 'lesson-03') return 3;
   if (anchor === 'lesson-04') return 4;
   return 0;
 }
@@ -989,14 +997,15 @@ let step=3;const seq=['今天','门店','销售额','较','昨日','增长','了
 }function nextToken(){step=Math.min(seq.length,step+1);renderTokens()}function copyPrompt(i){let el=document.getElementById('prompt'+i);el.select();try{document.execCommand('copy')}catch(e){}}function complete(){localStorage.setItem('aiDone','1');updateProgress()}function updateProgress() {
   const first = localStorage.getItem('aiDone') ? 1 : 0;
   const second = localStorage.getItem('ai_lesson2_done') === '1' ? 1 : 0;
-  let fourth = 0;
-  try {
-    const journal = JSON.parse(localStorage.getItem('AI-Academy-Lesson04-v1'));
-    fourth = journal?.done?.[0] === true ? 1 : 0;
-  } catch {
-    // An unreadable journal does not count toward completion.
+  let count = first + second;
+  for (const frame of coursePackageFrames) {
+    try {
+      const journal = JSON.parse(localStorage.getItem(frame.dataset.coursePackage));
+      if (journal?.done?.[0] === true) count++;
+    } catch {
+      // An unreadable journal does not count toward completion.
+    }
   }
-  const count = first + second + fourth;
   progress.value = count;
   progressText.textContent = '已完成 ' + count + ' / 30 讲';
 }for(let id of ['essay','notes']){let el=document.getElementById(id);el.value=localStorage.getItem('ai_'+id)||'';el.oninput=()=>localStorage.setItem('ai_'+id,el.value)}const qs=[["AI、ML、DL 的关系？", ["DL 属于 ML，ML 属于 AI", "AI 属于 DL", "完全独立"], 0, "AI 是领域，ML 是方法，DL 是分支。"], ["机器学习与规则编程的区别？", ["一定联网", "通过数据学习参数", "无需人为设计"], 1, "机器学习通过训练估计参数。"], ["深度学习的深度指？", ["深刻思想", "企业知识", "多层计算结构"], 2, "深度指网络层级。"], ["历史商品数据与实际销量训练模型属于？", ["监督学习", "无监督学习", "强化学习"], 0, "实际销量是标签。"], ["生成式 AI 与预测类 AI 的区别？", ["一定更准确", "生成新内容 vs 预测值或类别", "预测不需要数据"], 1, "任务目标不同。"], ["GPT 基础训练任务之一？", ["逐字存储互联网", "连接所有企业系统", "预测下一个词元"], 2, "自回归下一词元预测。"], ["采购 LLM API 就能操作 SAP？", ["不能，还需工具接口权限和执行机制", "可以自动理解系统", "只需 Prompt"], 0, "模型接入不等于系统打通。"], ["最符合 Agent 特征？", ["生成商品描述", "选择工具读取库存检查并提交审批", "固定公式计算"], 1, "围绕目标选择行动并反馈。"], ["固定折扣计算优先考虑？", ["训练 LLM", "多智能体", "传统程序或规则引擎"], 2, "确定性规则适合程序。"], ["企业 AI 平台合理思路？", ["组合规则、预测模型、LLM、Agent", "一个 LLM 替代所有系统", "购买足够多 Agent"], 0, "按业务选择技术并配套治理。"]];quiz.innerHTML=qs.map((q,i)=>`<p><b>${i+1}. ${q[0]}</b></p>${q[1].map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${'ABC'[j]}. ${o}</label>`).join('')}<div class="result" id="r${i}"></div>`).join('');function grade(){let s=0;qs.forEach((q,i)=>{let a=document.querySelector('input[name=q'+i+']:checked');let ok=a&&+a.value===q[2];if(ok)s+=10;document.getElementById('r'+i).textContent=(ok?'正确':'正确答案：'+'ABC'[q[2]])+' · '+q[3]});score.textContent='成绩 '+s+'/100 · '+(s>=80?'通过':'建议复习')};predict();renderTokens();updateProgress();
@@ -1057,4 +1066,4 @@ if (savedLessonReview) {
     localStorage.removeItem(lessonReviewKey);
   }
 }
-</script><script src="lessons/lesson-02.js" defer></script><script src="mobile-navigation.js" defer></script><script src="lessons/lesson-04-integration.js" defer></script></html>
+</script><script src="lessons/lesson-02.js" defer></script><script src="mobile-navigation.js" defer></script><script src="lessons/course-package-integration.js" defer></script></html>
